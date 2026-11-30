@@ -75,7 +75,6 @@ branch_chain = RunnableBranch(
 
 chain = classifier_chain | branch_chain
 
-
 result = chain.invoke({'content': "Apki mom cute hai"})
 
 print(result)
